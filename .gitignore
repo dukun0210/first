@@ -1,0 +1,15 @@
+# ---- AIWorkSpace 根仓库 ----
+# backend/ 与 frontend/ 为 git submodule，其忽略规则由各自仓库的 .gitignore 管理
+
+# ---- IDE ----
+.idea/
+*.iml
+.vscode/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Env ----
+.env
+.env.local
